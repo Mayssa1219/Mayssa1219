@@ -69,14 +69,19 @@ languages: Arabic (native)
 <div align="center">
 <table>
 <tr>
-<td><a href="https://github.com/Mayssa1219/GreenPathAI"><img src="assets/project1.svg" alt="GreenPathAI"/></a></td>
-<td><a href="https://github.com/Mayssa1219/GreenPathAISpring"><img src="assets/project2.svg" alt="GreenPathAISpring"/></a></td>
-<td><a href="https://github.com/Mayssa1219/partenerspace"><img src="assets/project3.svg" alt="partenerspace"/></a></td>
+<td><a href="https://github.com/Mayssa1219"><img src="assets/project1.svg" alt="Secure Infra"/></a></td>
+<td><a href="https://github.com/Mayssa1219"><img src="assets/project2.svg" alt="Datacenter GNS3"/></a></td>
+<td><a href="https://github.com/Mayssa1219"><img src="assets/project3.svg" alt="MedLink"/></a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Mayssa1219/MiraviaSymfony"><img src="assets/project4.svg" alt="MiraviaSymfony"/></a></td>
-<td><a href="https://github.com/Givemeboga/BioScan"><img src="assets/project5.svg" alt="BioScan"/></a></td>
-<td><a href="https://github.com/Mayssa1219/Pillowfy"><img src="assets/project6.svg" alt="Pillowfy"/></a></td>
+<td><a href="https://github.com/Givemeboga/BioScan"><img src="assets/project4.svg" alt="BioScan"/></a></td>
+<td><a href="https://github.com/Mayssa1219/GreenPathAI"><img src="assets/project5.svg" alt="GreenPathAI"/></a></td>
+<td><a href="https://github.com/Mayssa1219/GreenPathAISpring"><img src="assets/project6.svg" alt="GreenPathAISpring"/></a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Mayssa1219/partenerspace"><img src="assets/project7.svg" alt="partenerspace"/></a></td>
+<td><a href="https://github.com/Mayssa1219/MiraviaSymfony"><img src="assets/project8.svg" alt="MiraviaSymfony"/></a></td>
+<td><a href="https://github.com/Mayssa1219/Pillowfy"><img src="assets/project9.svg" alt="Pillowfy"/></a></td>
 </tr>
 </table>
 </div>
