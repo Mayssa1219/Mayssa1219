@@ -3,12 +3,12 @@
 <rect width="290" height="210" fill="#0A0F1C"/><rect x=".5" y=".5" width="289" height="209" fill="none" stroke="#00B4FF" stroke-opacity=".5"/>
 <path d="M.5 22V.5H22M268 .5H289.5V22" fill="none" stroke="#00B4FF" stroke-width="2.5"/>
 <text x="24" y="38" font-size="10" fill="#5B6B82" letter-spacing="2">OP. 03</text>
-<circle class="d" cx="105" cy="34" r="4" fill="#22C55E"/><text x="115" y="38" font-size="10" fill="#22C55E" letter-spacing="1">ACTIVE</text>
-<text x="24" y="82" font-size="26" font-weight="700" fill="#E6EDF3" letter-spacing="1">BIOSCAN</text>
+<circle class="d" cx="105" cy="34" r="4" fill="#F59E0B"/><text x="115" y="38" font-size="10" fill="#F59E0B" letter-spacing="1">IN PROGRESS</text>
+
+<text x="24" y="82" font-size="26" font-weight="700" fill="#E6EDF3" letter-spacing="1">MEDLINK</text>
 <line x1="24" y1="95" x2="70" y2="95" stroke="#00B4FF" stroke-width="3"/>
-<text x="24" y="118" font-size="12" fill="#00B4FF">Secure medical platform</text>
-<text x="24" y="136" font-size="11" fill="#E6EDF3" fill-opacity=".7">CI/CD · DevSecOps</text>
-<text x="24" y="150" font-size="1" fill="none">.</text>
-<rect x="24" y="156" width="77" height="22" rx="3" fill="none" stroke="#00B4FF" stroke-opacity=".7"/><text x="62.5" y="171" text-anchor="middle" font-size="10" fill="#00B4FF">DEVSECOPS</text><rect x="109" y="156" width="51" height="22" rx="3" fill="none" stroke="#00B4FF" stroke-opacity=".7"/><text x="134.5" y="171" text-anchor="middle" font-size="10" fill="#00B4FF">CI/CD</text><rect x="168" y="156" width="57" height="22" rx="3" fill="none" stroke="#00B4FF" stroke-opacity=".7"/><text x="196.5" y="171" text-anchor="middle" font-size="10" fill="#00B4FF">DOCKER</text>
-<text x="24" y="197" font-size="10" fill="#5B6B82">Plateforme médicale sécurisée</text>
+<text x="24" y="118" font-size="12" fill="#00B4FF">Healthcare platform</text>
+<text x="24" y="136" font-size="11" fill="#E6EDF3" fill-opacity=".7">DevSecOps approach</text>
+<rect x="24" y="156" width="57" height="22" rx="3" fill="none" stroke="#00B4FF" stroke-opacity=".7"/><text x="52.5" y="171" text-anchor="middle" font-size="10" fill="#00B4FF">HEALTH</text><rect x="89" y="156" width="77" height="22" rx="3" fill="none" stroke="#00B4FF" stroke-opacity=".7"/><text x="127.5" y="171" text-anchor="middle" font-size="10" fill="#00B4FF">DEVSECOPS</text>
+<text x="24" y="197" font-size="10" fill="#5B6B82">Plateforme de santé</text>
 </svg>
