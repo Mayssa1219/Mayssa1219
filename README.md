@@ -1,42 +1,41 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:00B4FF&height=240&section=header&text=MAYSSA%20JRAD&fontSize=64&fontColor=00B4FF&fontAlignY=36&animation=fadeIn&desc=CLASSIFIED%20//%20ENGINEERING%20PROFILE&descSize=18&descColor=FFFFFF&descAlignY=58" width="100%" alt="Mayssa Jrad"/>
+<img src="assets/banner.svg" width="100%" alt="Mayssa Jrad — Cybersecurity & Cloud Engineering"/>
 
 <a href="https://github.com/Mayssa1219">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=00B4FF&background=00000000&center=true&vCenter=true&width=760&lines=%3E+STATUS%3A+ACTIVE;%3E+Cybersecurity+%26+Cloud+Engineering;%3E+Building+secure+systems.+Automating+infrastructure.;%3E+Syst%C3%A8mes+s%C3%A9curis%C3%A9s.+Infrastructure+automatis%C3%A9e." alt="Typing"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1200&color=00B4FF&background=00000000&center=true&vCenter=true&width=820&lines=Network+Security+%7C+Kubernetes+%7C+DevSecOps;Seeking+a+6-month+PFE+in+Cybersecurity+%2F+Cloud+Security;Stage+PFE+de+6+mois+%E2%80%94+disponible+%C3%A0+l'international" alt="Typing"/>
 </a>
 
-<br/>
-
-![STATUS](https://img.shields.io/badge/STATUS-ACTIVE-00B4FF?style=for-the-badge&labelColor=0A0F1C)
-![CLEARANCE](https://img.shields.io/badge/CLEARANCE-LEVEL%204-00B4FF?style=for-the-badge&labelColor=0A0F1C)
-![BASE](https://img.shields.io/badge/BASE-TUNISIA-00B4FF?style=for-the-badge&labelColor=0A0F1C)
+![STATUS](https://img.shields.io/badge/PFE%202026-OPEN%20TO%20OFFERS-00B4FF?style=for-the-badge&labelColor=0A0F1C)
+![AWARD](https://img.shields.io/badge/%F0%9F%8F%86%201ST%20PRIZE-CYBER%20%26%20CLOUD%202026-FACC15?style=for-the-badge&labelColor=0A0F1C)
+![CCNA](https://img.shields.io/badge/CISCO-CCNA-00B4FF?style=for-the-badge&logo=cisco&logoColor=white&labelColor=0A0F1C)
 
 </div>
 
 <br/>
 
-<!-- ───────────────────────── 01 ───────────────────────── -->
-## 01 · SUBJECT PROFILE `// Profil`
+<img src="assets/sec01.svg" width="100%" alt="01 Subject Profile"/>
 
 <table>
 <tr>
-<td width="55%" valign="top">
+<td width="58%" valign="top">
 
-**🇬🇧** I'm a computer engineering student passionate about **cybersecurity** and **cloud engineering**. I build secure applications, automate their delivery with **CI/CD**, and deploy them with **Docker** and **Kubernetes**.
+**🇬🇧** 5th-year **Cybersecurity & Cloud Computing** engineering student at **ESPRIT Monastir**, with a Bachelor's in Software Engineering. I design and secure containerized applications and network infrastructures, from **network security** (firewall, VPN, IDS/IPS) to **application security** (TLS, RBAC, JWT), using **Docker, Kubernetes/K3s, GNS3, Nginx and CI/CD**.
 
-**🇫🇷** Étudiante en ingénierie informatique, passionnée de **cybersécurité** et de **cloud**. Je développe des applications sécurisées, j'automatise leur livraison avec **CI/CD** et je les déploie avec **Docker** et **Kubernetes**.
+**🇫🇷** Étudiante en 5e année Cybersécurité & Cloud Computing à **ESPRIT Monastir**, titulaire d'une licence en Génie Logiciel. Je conçois et sécurise des applications conteneurisées et des infrastructures réseau, de la **sécurité réseau** à la **sécurité applicative**.
 
 </td>
-<td width="45%" valign="top">
+<td width="42%" valign="top">
 
 ```yaml
 name:      Mayssa Jrad
-role:      Future Computer Engineer
-base:      Tunisia 🇹🇳
-focus:     Cybersecurity · DevSecOps · Cloud
-languages: Arabic · Français · English
-status:    Open to internships / stages
+role:      Future Cybersecurity Engineer
+school:    ESPRIT Monastir (2024 - now)
+base:      Monastir, Tunisia 🇹🇳
+seeking:   6-month PFE · international
+languages: Arabic (native)
+           Français (fluent)
+           English (professional)
 ```
 
 </td>
@@ -45,133 +44,136 @@ status:    Open to internships / stages
 
 <br/>
 
-<!-- ───────────────────────── 02 ───────────────────────── -->
-## 02 · MISSION OBJECTIVES `// Objectifs`
+<img src="assets/sec02.svg" width="100%" alt="02 Mission Objectives"/>
 
-| 🎯 | OBJECTIVE | OBJECTIF |
+| # | OBJECTIVE | OBJECTIF |
 | :-: | :-- | :-- |
-| 01 | Secure every stage of the software lifecycle | Sécuriser chaque étape du cycle de vie logiciel |
-| 02 | Automate infrastructure and deployments | Automatiser l'infrastructure et les déploiements |
-| 03 | Build projects with real-world impact (health, AI, green tech) | Créer des projets à impact réel (santé, IA, écologie) |
-| 04 | Land an engineering internship in Cyber / Cloud | Décrocher un stage d'ingénierie en Cyber / Cloud |
+| `01` | Secure every layer: network, containers, applications | Sécuriser chaque couche : réseau, conteneurs, applications |
+| `02` | Automate build, scan and deployment (DevSecOps) | Automatiser build, scan et déploiement (DevSecOps) |
+| `03` | Join a Cybersecurity / Cloud Security / DevSecOps team for my PFE | Intégrer une équipe Cyber / Cloud Security / DevSecOps pour mon PFE |
 
 <br/>
 
-<!-- ───────────────────────── 03 ───────────────────────── -->
-## 03 · ACTIVE OPERATIONS `// Projets`
+<img src="assets/sec03.svg" width="100%" alt="03 Service Record"/>
 
-<details open>
-<summary><b>🧬 OPERATION BIOSCAN</b> · Secure medical platform &nbsp;·&nbsp; 🟢 ACTIVE</summary>
-<br/>
-
-| | |
-| :-- | :-- |
-| **Briefing** | Plateforme médicale sécurisée · Secure medical platform |
-| **Focus** | CI/CD · DevSecOps |
-| **Stack** | ![Docker](https://img.shields.io/badge/Docker-0A0F1C?style=flat-square&logo=docker&logoColor=00B4FF) ![Jenkins](https://img.shields.io/badge/Jenkins-0A0F1C?style=flat-square&logo=jenkins&logoColor=00B4FF) ![Python](https://img.shields.io/badge/Python-0A0F1C?style=flat-square&logo=python&logoColor=00B4FF) |
-| **Repo** | [`github.com/Mayssa1219/BioScan`](https://github.com/Mayssa1219) |
-
-</details>
-
-<details open>
-<summary><b>🌱 OPERATION GREENPATHAI</b> · AI &amp; cloud deployment &nbsp;·&nbsp; 🟢 ACTIVE</summary>
-<br/>
-
-| | |
-| :-- | :-- |
-| **Briefing** | Solution IA déployée dans le cloud · AI solution deployed to the cloud |
-| **Focus** | AI · Cloud deployment |
-| **Stack** | ![Docker](https://img.shields.io/badge/Docker-0A0F1C?style=flat-square&logo=docker&logoColor=00B4FF) ![Python](https://img.shields.io/badge/Python-0A0F1C?style=flat-square&logo=python&logoColor=00B4FF) |
-| **Repo** | [`github.com/Mayssa1219/GreenPathAI`](https://github.com/Mayssa1219) |
-
-</details>
-
-<details>
-<summary><b>🩺 OPERATION MEDLINK</b> · Healthcare platform &nbsp;·&nbsp; 🟡 IN PROGRESS</summary>
-<br/>
-
-| | |
-| :-- | :-- |
-| **Briefing** | Add a 1-line description here · Ajoute une description |
-| **Stack** | Add your technologies here |
-| **Repo** | [`github.com/Mayssa1219/MedLink`](https://github.com/Mayssa1219) |
-
-</details>
+| PERIOD | MISSION | HIGHLIGHTS |
+| :-- | :-- | :-- |
+| **06/2026 – 07/2026** | **Cybersecurity & Cloud Intern** · OPTIMA SOFT | Docker + **K3s** cluster with public/internal network zones · **HTTPS/TLS** via Nginx reverse proxy + UFW · Prometheus, Grafana, Loki/Promtail monitoring · hardening with Fail2ban, Trivy, auditd, Ansible · **GitHub Actions** pipeline: build → scan → deploy |
+| **07/2025 – 08/2025** | **Full-Stack Intern** · OPTIMA SOFT | **GreenPathAI**: sustainable tourism platform (Angular, Spring Boot, PostgreSQL) · OTP + JWT authentication · Gemini AI assistant (GreenBot) · UML design, WCAG accessibility |
+| **02/2024 – 05/2024** | **Full-Stack Intern** · BFI Group | **BinovBank**: digital banking app (Spring Boot, Angular, PostgreSQL) · role-based access, BCrypt hashing · dashboard, unit tests, Agile/Kanban |
 
 <br/>
 
-<!-- ───────────────────────── 04 ───────────────────────── -->
-## 04 · DEVSECOPS PIPELINE `// Ma méthode`
+<img src="assets/sec04.svg" width="100%" alt="04 Active Operations"/>
+
+<div align="center">
+<table>
+<tr>
+<td><a href="https://github.com/Mayssa1219"><img src="assets/project1.svg" alt="Secure Cloud & Network Infrastructure"/></a></td>
+<td><a href="https://github.com/Mayssa1219"><img src="assets/project2.svg" alt="Datacenter GNS3"/></a></td>
+<td><a href="https://github.com/Mayssa1219/BioScan"><img src="assets/project3.svg" alt="BioScan"/></a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Mayssa1219/MedLink"><img src="assets/project4.svg" alt="MedLink"/></a></td>
+<td><a href="https://github.com/Mayssa1219/GreenPathAI"><img src="assets/project5.svg" alt="GreenPathAI"/></a></td>
+<td><a href="https://github.com/Mayssa1219"><img src="assets/project6.svg" alt="Miravia"/></a></td>
+</tr>
+</table>
+</div>
+
+<br/>
+
+<img src="assets/sec05.svg" width="100%" alt="05 Secure Architecture"/>
+
+**🛡️ Segmented network (GNS3) → containerized services (K3s)**
+
+```mermaid
+%%{init: {'theme':'dark','themeVariables':{'primaryColor':'#0A0F1C','primaryBorderColor':'#00B4FF','primaryTextColor':'#FFFFFF','lineColor':'#00B4FF','clusterBkg':'#0A0F1C','clusterBorder':'#00B4FF'}}}%%
+flowchart LR
+    NET([🌐 Internet]) --> FW{{🔥 Firewall · IDS/IPS}}
+    VPN([🔐 VPN]) --> FW
+    subgraph DMZ [DMZ · public zone]
+        NGX[Nginx reverse proxy · TLS]
+    end
+    subgraph INT [Internal zone · K3s]
+        BE[Backend API] --> DB[(PostgreSQL)]
+    end
+    FW --> NGX --> BE
+```
+
+**⚙️ DevSecOps pipeline (GitHub Actions)**
 
 ```mermaid
 %%{init: {'theme':'dark','themeVariables':{'primaryColor':'#0A0F1C','primaryBorderColor':'#00B4FF','primaryTextColor':'#FFFFFF','lineColor':'#00B4FF'}}}%%
 flowchart LR
-    A[💻 Code] --> B[🔍 SAST / Lint]
-    B --> C[📦 Docker Build]
-    C --> D[🛡️ Image Scan]
-    D --> E[🧪 Tests]
-    E --> F[☸️ Deploy K8s]
-    F --> G[📊 Monitor]
+    A[💻 Push] --> B[📦 Build Docker]
+    B --> C[🛡️ Trivy scan]
+    C --> D[☸️ Deploy K3s]
+    D --> E[📊 Prometheus · Grafana · Loki]
 ```
 
 <br/>
 
-<!-- ───────────────────────── 05 ───────────────────────── -->
-## 05 · CAPABILITY ASSESSMENT `// Compétences`
+<img src="assets/sec06.svg" width="100%" alt="06 Capability Assessment"/>
 
 <table>
 <tr>
 <td width="33%" valign="top">
 
-**🛡️ SECURITY**
-- Cybersecurity fundamentals
-- DevSecOps practices
-- Secure application design
+**🛡️ CYBERSECURITY**
+- Network security · Firewall · VPN
+- IDS/IPS · DMZ
+- TLS/HTTPS · RBAC · JWT
+- System hardening
+- Vulnerability scanning
 
 </td>
 <td width="33%" valign="top">
 
-**☁️ CLOUD & DEVOPS**
-- Docker
-- Kubernetes
-- Jenkins · CI/CD
+**☁️ CLOUD & DEVSECOPS**
+- Docker · Kubernetes/K3s
+- Linux · Nginx · GNS3
+- GitHub Actions · CI/CD
+- Trivy · Ansible
+- Prometheus · Grafana · Loki
 
 </td>
 <td width="33%" valign="top">
 
 **💻 DEVELOPMENT**
-- Python
-- Linux · Bash
-- Git · GitHub
+- Python · Java · JavaScript · PHP
+- Spring Boot · FastAPI
+- Angular · React · Symfony
+- PostgreSQL · MySQL · Oracle
+- REST · Postman · UML · Agile
 
 </td>
 </tr>
 </table>
 
 <div align="center">
-
-<img src="https://skillicons.dev/icons?i=py,bash,linux,git,github,githubactions,docker,kubernetes,jenkins,terraform,aws,prometheus,grafana&theme=dark" alt="Stack"/>
-
+<img src="https://skillicons.dev/icons?i=py,java,js,php,spring,fastapi,angular,react,symfony,postgres,mysql,docker,kubernetes,linux,nginx,githubactions,ansible,prometheus,grafana,git,postman&theme=dark&perline=11" alt="Stack"/>
 </div>
 
 <br/>
 
-<!-- ───────────────────────── 06 ───────────────────────── -->
-## 06 · CURRENTLY IN TRAINING `// En apprentissage`
+<img src="assets/sec07.svg" width="100%" alt="07 Credentials"/>
 
-```text
-[██████████░░] Kubernetes ........ in progress
-[█████████░░░] DevSecOps ......... in progress
-[████████░░░░] Cloud security .... in progress
-[███████░░░░░] Terraform / IaC ... exploring
-```
+| 🎓 EDUCATION | |
+| :-- | :-- |
+| **2024 – now** | Engineering cycle, Cybersecurity & Cloud Computing · ESPRIT Monastir |
+| **2021 – 2024** | Bachelor's in Software Engineering & Information Systems · Faculty of Sciences of Monastir |
 
-> ✏️ Edit this list to match what you're really learning, authenticity matters.
+| 📜 CERTIFICATIONS & AWARDS | |
+| :-- | :-- |
+| 🏆 **2026** | **1st Prize, Best Cyber & Cloud Project**, Bal des Projets, ESPRIT |
+| ✅ **2026** | CCNA · Cisco |
+| ✅ **2026** | Cybersecurity Threat Landscape · LinkedIn Learning |
+| ✅ **2020** | NDG Linux Essentials · Cisco |
 
 <br/>
 
-<!-- ───────────────────────── 07 ───────────────────────── -->
-## 07 · SURVEILLANCE LOG `// Statistiques`
+<img src="assets/sec08.svg" width="100%" alt="08 Surveillance Log"/>
 
 <div align="center">
 
@@ -180,26 +182,20 @@ flowchart LR
 
 <img src="https://streak-stats.demolab.com?user=Mayssa1219&background=0A0F1C&ring=00B4FF&fire=00B4FF&currStreakLabel=00B4FF&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E&border=00B4FF" alt="Streak"/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Mayssa1219&bg_color=0A0F1C&color=00B4FF&line=00B4FF&point=FFFFFF&area=true&area_color=00B4FF&hide_border=true" alt="Activity"/>
-
 </div>
 
 <br/>
 
-<!-- ───────────────────────── 08 ───────────────────────── -->
-## 08 · CONTACT PROTOCOL `// Contact`
+<img src="assets/sec09.svg" width="100%" alt="09 Contact Protocol"/>
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-CONNECT-00B4FF?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0A0F1C)](https://www.linkedin.com/in/YOUR-LINKEDIN/)
-[![Email](https://img.shields.io/badge/EMAIL-TRANSMIT-00B4FF?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0A0F1C)](mailto:YOUR-EMAIL@example.com)
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-ACCESS-00B4FF?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0A0F1C)](https://YOUR-PORTFOLIO.com)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-CONNECT-00B4FF?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0A0F1C)](https://www.linkedin.com/in/mayssa-jrad)
+[![Email](https://img.shields.io/badge/EMAIL-TRANSMIT-00B4FF?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0A0F1C)](mailto:Maydssa.Jrad@esprim.tn)
+[![GitHub](https://img.shields.io/badge/GITHUB-Mayssa1219-00B4FF?style=for-the-badge&logo=github&logoColor=white&labelColor=0A0F1C)](https://github.com/Mayssa1219)
 
-```text
-> END OF FILE // FIN DU DOSSIER
-> "Security is not a product, it's a process."
-```
+<br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00B4FF,100:000000&height=120&section=footer" width="100%" alt="footer"/>
+<img src="assets/footer.svg" width="100%" alt="End of file"/>
 
 </div>
