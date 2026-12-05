@@ -69,14 +69,14 @@ languages: Arabic (native)
 <div align="center">
 <table>
 <tr>
-<td><a href="https://github.com/Mayssa1219"><img src="assets/project1.svg" alt="Secure Cloud & Network Infrastructure"/></a></td>
-<td><a href="https://github.com/Mayssa1219"><img src="assets/project2.svg" alt="Datacenter GNS3"/></a></td>
-<td><a href="https://github.com/Mayssa1219/BioScan"><img src="assets/project3.svg" alt="BioScan"/></a></td>
+<td><a href="https://github.com/Mayssa1219/GreenPathAI"><img src="assets/project1.svg" alt="GreenPathAI"/></a></td>
+<td><a href="https://github.com/Mayssa1219/GreenPathAISpring"><img src="assets/project2.svg" alt="GreenPathAISpring"/></a></td>
+<td><a href="https://github.com/Mayssa1219/partenerspace"><img src="assets/project3.svg" alt="partenerspace"/></a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Mayssa1219/MedLink"><img src="assets/project4.svg" alt="MedLink"/></a></td>
-<td><a href="https://github.com/Mayssa1219/GreenPathAI"><img src="assets/project5.svg" alt="GreenPathAI"/></a></td>
-<td><a href="https://github.com/Mayssa1219"><img src="assets/project6.svg" alt="Miravia"/></a></td>
+<td><a href="https://github.com/Mayssa1219/MiraviaSymfony"><img src="assets/project4.svg" alt="MiraviaSymfony"/></a></td>
+<td><a href="https://github.com/Givemeboga/BioScan"><img src="assets/project5.svg" alt="BioScan"/></a></td>
+<td><a href="https://github.com/Mayssa1219/Pillowfy"><img src="assets/project6.svg" alt="Pillowfy"/></a></td>
 </tr>
 </table>
 </div>
@@ -177,8 +177,8 @@ flowchart LR
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Mayssa1219&show_icons=true&bg_color=0A0F1C&title_color=00B4FF&icon_color=00B4FF&text_color=C9D1D9&border_color=00B4FF&count_private=true" alt="Stats"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mayssa1219&layout=compact&bg_color=0A0F1C&title_color=00B4FF&text_color=C9D1D9&border_color=00B4FF" alt="Languages"/>
+<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Mayssa1219&theme=github_dark" alt="Stats"/>
+<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Mayssa1219&theme=github_dark" alt="Languages"/>
 
 <img src="https://streak-stats.demolab.com?user=Mayssa1219&background=0A0F1C&ring=00B4FF&fire=00B4FF&currStreakLabel=00B4FF&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E&border=00B4FF" alt="Streak"/>
 
