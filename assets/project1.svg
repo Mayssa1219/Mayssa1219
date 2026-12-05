@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="290" height="210" viewBox="0 0 290 210">
+<style>text{font-family:'Fira Code','JetBrains Mono',Consolas,Menlo,monospace}.d{animation:p 2s ease-in-out infinite}@keyframes p{50%{opacity:.3}}</style>
+<rect width="290" height="210" fill="#0A0F1C"/><rect x=".5" y=".5" width="289" height="209" fill="none" stroke="#00B4FF" stroke-opacity=".5"/>
+<path d="M.5 22V.5H22M268 .5H289.5V22" fill="none" stroke="#00B4FF" stroke-width="2.5"/>
+<text x="24" y="38" font-size="10" fill="#5B6B82" letter-spacing="2">OP. 01</text>
+<circle class="d" cx="105" cy="34" r="4" fill="#FACC15"/><text x="115" y="38" font-size="10" fill="#FACC15" letter-spacing="1">★ 1ST PRIZE 2026</text>
+<text x="24" y="82" font-size="21" font-weight="700" fill="#E6EDF3" letter-spacing="1">SECURE INFRA</text>
+<line x1="24" y1="95" x2="70" y2="95" stroke="#00B4FF" stroke-width="3"/>
+<text x="24" y="118" font-size="12" fill="#00B4FF">GNS3 · Docker · Kubernetes</text>
+<text x="24" y="136" font-size="11" fill="#E6EDF3" fill-opacity=".7">Firewall, VPN, IDS/IPS, DMZ</text>
+<text x="24" y="150" font-size="1" fill="none">.</text>
+<rect x="24" y="156" width="44" height="22" rx="3" fill="none" stroke="#00B4FF" stroke-opacity=".7"/><text x="46.0" y="171" text-anchor="middle" font-size="10" fill="#00B4FF">GNS3</text><rect x="76" y="156" width="64" height="22" rx="3" fill="none" stroke="#00B4FF" stroke-opacity=".7"/><text x="108.0" y="171" text-anchor="middle" font-size="10" fill="#00B4FF">IDS/IPS</text><rect x="148" y="156" width="37" height="22" rx="3" fill="none" stroke="#00B4FF" stroke-opacity=".7"/><text x="166.5" y="171" text-anchor="middle" font-size="10" fill="#00B4FF">K3S</text>
+<text x="24" y="197" font-size="10" fill="#5B6B82">Infra réseau segmentée &amp; sécurisée</text>
+</svg>

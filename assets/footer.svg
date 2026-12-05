@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="90" viewBox="0 0 900 90">
+<style>text{font-family:'Fira Code','JetBrains Mono',Consolas,Menlo,monospace}.b{animation:b 1s steps(1) infinite}@keyframes b{50%{opacity:0}}</style>
+<rect width="900" height="90" fill="#0A0F1C"/><line x1="0" y1="1" x2="900" y2="1" stroke="#00B4FF" stroke-opacity=".5"/>
+<text x="450" y="38" text-anchor="middle" font-size="14" fill="#00B4FF" letter-spacing="3">&gt; END OF FILE  //  FIN DU DOSSIER</text>
+<text x="450" y="64" text-anchor="middle" font-size="12" fill="#5B6B82">"Security is not a product, it's a process."<tspan class="b" fill="#00B4FF"> █</tspan></text></svg>
